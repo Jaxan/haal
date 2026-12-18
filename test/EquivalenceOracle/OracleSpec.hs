@@ -1,4 +1,4 @@
-module EquivalenceOracleSpec (
+module EquivalenceOracle.OracleSpec (
     spec,
 ) where
 

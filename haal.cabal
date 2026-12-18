@@ -172,7 +172,8 @@ test-suite haal-test
       AutomatonSpec
       CachedSpec
       DotSpec
-      EquivalenceOracleSpec
+      EquivalenceOracle.OracleSpec
+      EquivalenceOracle.StateIdentifiersSpec
       StatisticsSpec
       SULSpec
       TrieSpec
